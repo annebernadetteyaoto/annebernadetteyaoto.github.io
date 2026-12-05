@@ -1,3 +1,4 @@
+
 const weaponContainer = document.getElementById("weaponContainer");
 const searchInput = document.getElementById("searchInput");
 const categoryFilter = document.getElementById("categoryFilter");

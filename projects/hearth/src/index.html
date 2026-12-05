@@ -1,0 +1,360 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101713" />
+    <title>Hearth | Household Inventory</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="/main.js" defer></script>
+  </head>
+
+  <body>
+    <div class="app-shell">
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-icon">✳</div>
+          <div class="brand-text">
+            <span class="brand-name">hearth</span>
+            <span class="brand-subtitle">HOUSEHOLD INVENTORY</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <div class="nav-section">
+            <span class="nav-label">OVERVIEW</span>
+
+            <button class="nav-item active" data-page="dashboard">
+              <span class="nav-icon">⌂</span>
+              <span>Dashboard</span>
+            </button>
+          </div>
+
+          <div class="nav-section">
+            <span class="nav-label">STORAGE</span>
+
+            <button class="nav-item" data-page="pantry">
+              <span class="nav-icon">♧</span>
+              <span>Pantry</span>
+            </button>
+
+            <button class="nav-item" data-page="fridge">
+              <span class="nav-icon">▣</span>
+              <span>Fridge</span>
+            </button>
+
+            <button class="nav-item" data-page="freezer">
+              <span class="nav-icon">❄</span>
+              <span>Freezer</span>
+            </button>
+
+            <div class="nav-subitems">
+              <button class="nav-subitem" data-page="frozen-meals">
+                Frozen Meals
+              </button>
+              <button class="nav-subitem" data-page="raw-ingredients">
+                Raw Ingredients
+              </button>
+            </div>
+
+            <button class="nav-item" data-page="spices">
+              <span class="nav-icon">✿</span>
+              <span>Spices</span>
+            </button>
+
+            <button class="nav-item" data-page="miscellaneous">
+              <span class="nav-icon">▤</span>
+              <span>Miscellaneous</span>
+            </button>
+
+            <button class="nav-item" data-page="baking">
+              <span class="nav-icon">♨</span>
+              <span>Baking</span>
+            </button>
+          </div>
+
+          <div class="nav-section">
+            <span class="nav-label">HOUSEHOLD</span>
+
+            <button class="nav-item" data-page="shopping">
+              <span class="nav-icon">🛒</span>
+              <span>Shopping Lists</span>
+            </button>
+
+            <button class="nav-item" data-page="history">
+              <span class="nav-icon">↺</span>
+              <span>History</span>
+            </button>
+          </div>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <button class="nav-item" data-page="settings">
+            <span class="nav-icon">⚙</span>
+            <span>Settings</span>
+          </button>
+
+          <div class="sidebar-footer">
+            <span class="footer-dot"></span>
+            <span>Stored locally on this device</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Main application -->
+      <main class="main-content">
+
+        <header class="topbar">
+          <div class="mobile-brand">
+            <span class="brand-icon">✳</span>
+            <span class="brand-name">hearth</span>
+          </div>
+
+          <div class="topbar-right">
+            <span class="topbar-date" id="current-date"></span>
+            <div class="user-avatar">H</div>
+          </div>
+        </header>
+
+        <!-- Dashboard -->
+        <section class="page-content" id="dashboard-page">
+
+          <div class="page-heading">
+            <div>
+              <span class="eyebrow">YOUR HOUSEHOLD</span>
+              <h1>Dashboard</h1>
+              <p class="page-description">
+                A little overview of what's happening at home.
+              </p>
+            </div>
+          </div>
+
+          <div class="dashboard-grid">
+
+            <!-- Expiring products -->
+            <section class="panel expiry-panel">
+              <div class="panel-heading">
+                <div>
+                  <div class="panel-title-row">
+                    <h2>Expiring soon</h2>
+                    <span class="heading-icon">◷</span>
+                  </div>
+                  <p>Products expiring within the next 30 days</p>
+                </div>
+
+                <span class="count-label">4 items</span>
+              </div>
+
+              <div class="product-list">
+
+                <article class="product-row">
+                  <div class="product-symbol dairy">🥛</div>
+                  <div class="product-info">
+                    <span class="product-name">Milk</span>
+                    <span class="product-location">Fridge · Dairy</span>
+                  </div>
+                  <div class="expiry-info urgent">
+                    <span class="expiry-days">3 days</span>
+                    <span class="expiry-date">29 Nov</span>
+                  </div>
+                </article>
+
+                <article class="product-row">
+                  <div class="product-symbol meat">🍗</div>
+                  <div class="product-info">
+                    <span class="product-name">Chicken breast</span>
+                    <span class="product-location">Freezer · Raw Ingredients</span>
+                  </div>
+                  <div class="expiry-info soon">
+                    <span class="expiry-days">8 days</span>
+                    <span class="expiry-date">4 Dec</span>
+                  </div>
+                </article>
+
+                <article class="product-row">
+                  <div class="product-symbol dairy">🥣</div>
+                  <div class="product-info">
+                    <span class="product-name">Sour cream</span>
+                    <span class="product-location">Fridge · Dairy</span>
+                  </div>
+                  <div class="expiry-info normal">
+                    <span class="expiry-days">14 days</span>
+                    <span class="expiry-date">10 Dec</span>
+                  </div>
+                </article>
+
+                <article class="product-row">
+                  <div class="product-symbol vegetable">🥕</div>
+                  <div class="product-info">
+                    <span class="product-name">Carrots</span>
+                    <span class="product-location">Pantry · Vegetables</span>
+                  </div>
+                  <div class="expiry-info normal">
+                    <span class="expiry-days">23 days</span>
+                    <span class="expiry-date">19 Dec</span>
+                  </div>
+                </article>
+
+              </div>
+
+              <div class="panel-footer">
+                <span>Showing illustrative sample items</span>
+                <button class="text-button" data-page="fridge">
+                  View inventory <span>→</span>
+                </button>
+              </div>
+            </section>
+
+            <!-- Shopping list -->
+            <section class="panel grocery-panel">
+              <div class="panel-heading">
+                <div>
+                  <div class="panel-title-row">
+                    <h2>Shopping list</h2>
+                    <span class="heading-icon">🛒</span>
+                  </div>
+                  <p>Your upcoming purchases</p>
+                </div>
+
+                <button class="icon-button" data-page="shopping" aria-label="Open shopping lists">
+                  ↗
+                </button>
+              </div>
+
+              <div class="grocery-section">
+                <div class="grocery-section-heading">
+                  <span>ONE-TIME PURCHASES</span>
+                  <span class="section-count">2</span>
+                </div>
+
+                <div class="grocery-row">
+                  <span class="grocery-name">Dishwashing liquid</span>
+                  <span class="grocery-quantity">1 bottle</span>
+                </div>
+
+                <div class="grocery-row">
+                  <span class="grocery-name">Kitchen sponges</span>
+                  <span class="grocery-quantity">2 pieces</span>
+                </div>
+              </div>
+
+              <div class="grocery-section">
+                <div class="grocery-section-heading">
+                  <span>STOCK PURCHASES</span>
+                  <span class="section-count">2</span>
+                </div>
+
+                <div class="grocery-row">
+                  <span class="grocery-name">Milk</span>
+                  <span class="grocery-quantity">2 cartons</span>
+                </div>
+
+                <div class="grocery-row">
+                  <span class="grocery-name">Potatoes</span>
+                  <span class="grocery-quantity">2 kg</span>
+                </div>
+              </div>
+
+              <div class="panel-footer grocery-footer">
+                <span>4 items to purchase</span>
+                <button class="text-button" data-page="shopping">
+                  View list <span>→</span>
+                </button>
+              </div>
+            </section>
+
+          </div>
+
+          <div class="dashboard-note">
+            <span class="note-icon">✳</span>
+            <span>
+              Keep an eye on your supplies. A little organization goes a long way.
+            </span>
+          </div>
+
+        </section>
+
+        <!-- Placeholder for other pages -->
+        <section class="page-content hidden" id="placeholder-page">
+          <div class="page-heading">
+            <div>
+              <span class="eyebrow">YOUR HOUSEHOLD</span>
+              <h1 id="placeholder-title">Pantry</h1>
+
+              <p class="page-description" id="placeholder-description"></p>
+
+              <!-- Editable category description -->
+              <div class="category-description-area hidden" id="category-description-area">
+                <div class="category-description-display">
+                  <p id="category-description"></p>
+
+                  <button
+                    class="edit-description-button"
+                    id="edit-description-button"
+                    type="button"
+                    aria-label="Edit category description"
+                    title="Edit description"
+                  >
+                    <span aria-hidden="true">✎</span>
+                    <span>Edit description</span>
+                  </button>
+                </div>
+
+                <!-- Description editor -->
+                <div class="description-editor hidden" id="description-editor">
+                  <label for="description-input">Category description</label>
+
+                  <textarea
+                    id="description-input"
+                    maxlength="500"
+                    rows="3"
+                    placeholder="Describe what belongs in this category..."
+                  ></textarea>
+
+                  <div class="description-editor-footer">
+                    <span class="description-status" id="description-status">
+                      Up to 500 characters
+                    </span>
+
+                    <div class="description-editor-actions">
+                      <button
+                        class="secondary-button"
+                        id="cancel-description-button"
+                        type="button"
+                      >
+                        Cancel
+                      </button>
+
+                      <button
+                        class="primary-button"
+                        id="save-description-button"
+                        type="button"
+                      >
+                        Save description
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="empty-state panel">
+            <div class="empty-icon">✳</div>
+            <h2>This space is being prepared.</h2>
+            <p>
+              We'll build this section as part of Hearth's inventory system.
+            </p>
+            <button class="secondary-button" data-page="dashboard">
+              Return to dashboard
+            </button>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </body>
+</html>

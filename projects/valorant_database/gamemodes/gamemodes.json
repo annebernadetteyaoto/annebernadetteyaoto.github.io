@@ -1,0 +1,111 @@
+{
+    "gamemodes": [
+        {
+            "displayName": "All Random One Site",
+            "category": "limited-time",
+            "isPlayable": false,
+            "isLimitedTime": true,
+            "queues": []
+        },
+        {
+            "displayName": "Gauntlet: Glitched",
+            "category": "limited-time",
+            "isPlayable": true,
+            "isLimitedTime": true,
+            "queues": []
+        },
+        {
+            "displayName": "Standard",
+            "category": "core",
+            "isPlayable": true,
+            "isLimitedTime": false,
+            "queues": [
+                {
+                    "displayName": "Unrated",
+                    "queueType": "unranked"
+                },
+                {
+                    "displayName": "Competitive",
+                    "queueType": "ranked"
+                }
+            ]
+        },
+        {
+            "displayName": "Deathmatch",
+            "category": "core",
+            "isPlayable": true,
+            "isLimitedTime": false,
+            "queues": []
+        },
+        {
+            "displayName": "Knockout",
+            "category": "limited-time",
+            "isPlayable": false,
+            "isLimitedTime": true,
+            "queues": []
+        },
+        {
+            "displayName": "Retake",
+            "category": "limited-time",
+            "isPlayable": false,
+            "isLimitedTime": true,
+            "queues": []
+        },
+        {
+            "displayName": "Escalation",
+            "category": "core",
+            "isPlayable": true,
+            "isLimitedTime": false,
+            "queues": []
+        },
+        {
+            "displayName": "Team Deathmatch",
+            "category": "core",
+            "isPlayable": true,
+            "isLimitedTime": false,
+            "queues": []
+        },
+        {
+            "displayName": "Replication",
+            "category": "limited-time",
+            "isPlayable": false,
+            "isLimitedTime": true,
+            "queues": []
+        },
+        {
+            "displayName": "Spike Rush",
+            "category": "core",
+            "isPlayable": true,
+            "isLimitedTime": false,
+            "queues": []
+        },
+        {
+            "displayName": "Skirmish",
+            "category": "limited-time",
+            "isPlayable": false,
+            "isLimitedTime": true,
+            "queues": []
+        },
+        {
+            "displayName": "Skirmish: Ascension",
+            "category": "limited-time",
+            "isPlayable": false,
+            "isLimitedTime": true,
+            "queues": []
+        },
+        {
+            "displayName": "Snowball Fight",
+            "category": "limited-time",
+            "isPlayable": false,
+            "isLimitedTime": true,
+            "queues": []
+        },
+        {
+            "displayName": "Swiftplay",
+            "category": "core",
+            "isPlayable": true,
+            "isLimitedTime": false,
+            "queues": []
+        }
+    ]
+}

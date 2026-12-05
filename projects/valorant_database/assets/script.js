@@ -79,8 +79,6 @@ const sortAgents = (agents) => {
 
 
 // Display agents
-
-// Display agents
 const displayAgents = () => {
 
     const searchTerm = searchInput.value.toLowerCase().trim();
@@ -138,8 +136,10 @@ const displayAgents = () => {
 
                         <div class="imgContainer"
                             style="background-color: ${iconColor};">
+
                             <img src="${agent.displayIcon}"
                                 alt="${agent.displayName}">
+
                         </div>
 
                         <div class="ps-3">
@@ -164,7 +164,6 @@ const displayAgents = () => {
         container.insertAdjacentHTML("beforeend", content);
     });
 };
-
 
 
 // Search event listeners
@@ -205,8 +204,11 @@ navigation.addEventListener("click", (event) => {
     selectedSection.hidden = false;
 });
 
+
+// Current year
 document.getElementById("currentYear").textContent =
     new Date().getFullYear();
+
 
 // Initialize
 fetchAgents();

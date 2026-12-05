@@ -1,0 +1,170 @@
+
+/* =========================
+   COMPETITIVE TIERS
+========================= */
+
+.tiers-page {
+    flex: 1;
+    padding-bottom: 40px;
+}
+
+.tiers-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.tiers-subtitle {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+
+/* =========================
+   RANK BOARD
+========================= */
+
+.rank-board {
+    width: 100%;
+    overflow: hidden;
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+
+/* =========================
+   RANK ROWS
+========================= */
+
+.rank-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-bottom: 1px solid var(--border);
+}
+
+.rank-row:last-child {
+    border-bottom: none;
+}
+
+
+/* =========================
+   RANK CELLS
+========================= */
+
+.rank-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+    min-height: 190px;
+    padding: 20px 10px;
+
+    text-align: center;
+    border-right: 1px solid var(--border);
+
+    transition: background-color 0.2s ease;
+}
+
+.rank-cell:last-child {
+    border-right: none;
+}
+
+.rank-cell:hover {
+    background-color: var(--panel-secondary);
+}
+
+
+/* =========================
+   RANK ICONS
+========================= */
+
+.rank-icon {
+    display: block;
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+    object-fit: contain;
+}
+
+
+/* =========================
+   RANK NAMES
+========================= */
+
+.rank-name {
+    margin: 0;
+    color: var(--text);
+    font-size: 1.05rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+
+/* =========================
+   UNRANKED / RADIANT
+========================= */
+
+.standalone-row {
+    grid-template-columns: 1fr;
+}
+
+.standalone-row .rank-cell {
+    min-height: 150px;
+    border-right: none;
+}
+
+.standalone-row .rank-icon {
+    width: 75px;
+    height: 75px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 576px) {
+
+    .rank-cell {
+        min-height: 145px;
+        padding: 12px 5px;
+    }
+
+    .rank-icon {
+        width: 65px;
+        height: 65px;
+        margin-bottom: 8px;
+    }
+
+    .rank-name {
+        font-size: 0.8rem;
+    }
+
+    .standalone-row .rank-cell {
+        min-height: 130px;
+    }
+
+    .standalone-row .rank-icon {
+        width: 70px;
+        height: 70px;
+    }
+
+}
+
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rank-cell {
+        transition: none;
+    }
+
+}
