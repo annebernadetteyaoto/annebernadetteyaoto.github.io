@@ -128,7 +128,7 @@ const displayAgents = () => {
         const content = `
             <div class="col-12 col-md-6 col-lg-4 mb-3">
 
-                <a href="view.html?uuid=${encodeURIComponent(agent.uuid)}"
+                <a href="assets/view.html?uuid=${encodeURIComponent(agent.uuid)}"
                     class="agent-link">
 
                     <div class="card agent-card rounded-4 shadow p-3

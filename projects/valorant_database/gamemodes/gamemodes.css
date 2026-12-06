@@ -1,0 +1,290 @@
+/* =========================
+   GAME MODES PAGE
+========================= */
+
+.gamemodes-page {
+    flex: 1;
+    padding-top: 40px;
+    padding-bottom: 60px;
+}
+
+.gamemodes-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 45px;
+}
+
+.gamemodes-heading h1 {
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.gamemodes-subtitle {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+
+/* =========================
+   GAME MODE SECTIONS
+========================= */
+
+.gamemode-section {
+    margin-bottom: 55px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+.section-heading h2 {
+    margin-bottom: 6px;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.section-heading p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+
+/* =========================
+   GAME MODE CARDS
+========================= */
+
+.gamemode-card {
+    height: 100%;
+    overflow: hidden;
+
+    background-color: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.gamemode-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+
+/* =========================
+   CARD HEADER
+========================= */
+
+.gamemode-card-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.gamemode-icon {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+
+    object-fit: contain;
+}
+
+.gamemode-icon-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+
+    background-color: var(--panel-secondary);
+    border-radius: 10px;
+
+    color: var(--muted);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.gamemode-title {
+    min-width: 0;
+}
+
+.gamemode-title h3 {
+    margin: 0 0 6px;
+    color: var(--text);
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.gamemode-category {
+    display: inline-block;
+    color: var(--muted);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   CARD BODY
+========================= */
+
+.gamemode-card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 20px;
+}
+
+
+/* =========================
+   AVAILABILITY
+========================= */
+
+.availability-badge {
+    display: inline-block;
+    align-self: flex-start;
+
+    padding: 6px 10px;
+    border-radius: 6px;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.availability-badge.playable {
+    background-color: rgba(46, 204, 113, 0.12);
+    color: #6FE0A0;
+}
+
+.availability-badge.unavailable {
+    background-color: rgba(255, 70, 85, 0.12);
+    color: #FF7B86;
+}
+
+
+/* =========================
+   MODE DETAILS
+========================= */
+
+.gamemode-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    font-size: 0.9rem;
+    color: var(--text);
+}
+
+.detail-label {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================
+   QUEUES
+========================= */
+
+.gamemode-queues {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.queue-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.queue-badge {
+    display: inline-block;
+
+    padding: 5px 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    background-color: var(--panel-secondary);
+    color: var(--text);
+
+    font-size: 0.8rem;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.last-updated {
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-size: 0.8rem;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 576px) {
+
+    .gamemodes-page {
+        padding-top: 25px;
+    }
+
+    .gamemodes-heading {
+        margin-bottom: 30px;
+    }
+
+    .gamemode-section {
+        margin-bottom: 40px;
+    }
+
+    .gamemode-card-header {
+        padding: 15px;
+    }
+
+    .gamemode-card-body {
+        padding: 15px;
+    }
+
+    .gamemode-icon,
+    .gamemode-icon-placeholder {
+        width: 55px;
+        height: 55px;
+    }
+
+}
+
+
+/* =========================
+   REDUCED MOTION
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gamemode-card {
+        transition: none;
+    }
+
+    .gamemode-card:hover {
+        transform: none;
+    }
+
+}
