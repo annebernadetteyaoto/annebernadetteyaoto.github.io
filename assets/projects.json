@@ -1,5 +1,17 @@
 {
   "projects": [
+    {
+      "header": "Hearth",
+      "description": "An offline-first desktop application for managing household inventory, tracking food expiry dates, organizing storage categories, and maintaining shopping lists.",
+      "features": ["Tauri", "JavaScript", "HTML", "CSS", "SQLite"],
+      "date": "December 2026",
+      "type": "Personal Project",
+      "stage": "Ongoing",
+      "featured": true,
+      "demo": "",
+      "github": "https://github.com/annebernadetteyaoto/annebernadetteyaoto.github.io/tree/master/projects/hearth",
+      "image": ""
+     },
       {
       "header": "Valorant Database",
       "description": "A webpage featuring different Valorant information (agents, weapons, maps, competitive tiers, game modes).",
